@@ -1,0 +1,225 @@
+.dashboard-container {
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.dashboard-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 40px;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 500px;
+
+  display: block;
+  margin: auto;
+
+  padding: 14px;
+
+  border: none;
+  border-radius: 12px;
+
+  outline: none;
+
+  background: #1e293b;
+  color: white;
+
+  font-size: 16px;
+
+  box-shadow: 0 0 10px rgba(255,255,255,0.08);
+}
+
+.quote-form {
+  max-width: 500px;
+  margin: auto;
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255,255,255,0.1);
+}
+
+.quote-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: #334155;
+  color: white;
+  font-size: 16px;
+}
+
+.quote-button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #7c3aed;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.quote-button:hover {
+  background: #6d28d9;
+}
+
+.quotes-list {
+  margin-top: 40px;
+}
+
+.quote-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+
+  overflow: hidden;
+  position: relative;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.quote-card:hover {
+  transform: translateY(-6px) scale(1.02);
+
+  background: linear-gradient(
+    135deg,
+    rgba(124, 58, 237, 0.35),
+    rgba(59, 130, 246, 0.25),
+    rgba(236, 72, 153, 0.25)
+  );
+
+  box-shadow:
+    0 0 25px rgba(168, 85, 247, 0.35),
+    0 0 40px rgba(59, 130, 246, 0.2);
+
+  backdrop-filter: blur(10px);
+}
+
+.edit-button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.edit-button:hover {
+  opacity: 0.9;
+}
+
+.quote-text {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.quote-author {
+  color: #cbd5e1;
+  margin-bottom: 15px;
+}
+
+.quote-mood {
+  display: inline-block;
+
+  margin-bottom: 15px;
+  padding: 6px 12px;
+
+  border-radius: 20px;
+
+  background: rgba(255,255,255,0.08);
+
+  color: #e2e8f0;
+
+  font-size: 14px;
+
+  backdrop-filter: blur(5px);
+}
+
+.delete-button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: crimson;
+  color: white;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  opacity: 0.9;
+}
+
+.navbar {
+  background: #020617;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logout-button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #7c3aed;
+  color: white;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background: #6d28d9;
+}
+
+body::before {
+  content: "";
+
+  position: fixed;
+  inset: 0;
+
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,0.15) 2px, transparent 2px),
+    radial-gradient(circle at 80% 30%, rgba(255,255,255,0.12) 2px, transparent 2px),
+    radial-gradient(circle at 50% 80%, rgba(255,255,255,0.1) 2px, transparent 2px),
+    radial-gradient(circle at 10% 70%, rgba(255,255,255,0.08) 2px, transparent 2px);
+
+  background-size: 300px 300px;
+
+  animation: sparkleMove 20s linear infinite;
+
+  pointer-events: none;
+
+  z-index: -1;
+}
+
+@keyframes sparkleMove {
+  from {
+    transform: translateY(0px);
+  }
+
+  to {
+    transform: translateY(-100px);
+  }
+}
+
+.glow-purple {
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.35);
+}
+
+.glow-blue {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.35);
+}
+
+.glow-pink {
+  box-shadow: 0 0 20px rgba(236, 72, 153, 0.35);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.35);
+}
